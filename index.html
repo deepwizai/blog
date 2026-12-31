@@ -4,9 +4,12 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>DeepwizAI</title>
+        <meta name="description" content="Machine learning blogs, research and projects, with the maths worked through step by step.">
+        <link rel="icon" href="assets/logo/deepwizai-07.svg">
 
         <!-- CSS -->
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="pages.css">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 
         <!-- Font Awesome 6 (stable; FA7 changed class names breaking fas/far prefixes) -->
@@ -23,12 +26,12 @@
 
                 <!-- Desktop navigation -->
                 <ul class="nav-links">
-                    <li><a href="#" class="nav-link">Home</a></li>
-                    <li><a href="#" class="nav-link">Blogs</a></li>
-                    <li><a href="#" class="nav-link">Shorts</a></li>
-                    <li><a href="#" class="nav-link">Research</a></li>
-                    <li><a href="#" class="nav-link">Projects</a></li>
-                    <li><a href="#" class="nav-link">About Us</a></li>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="blogs/" class="nav-link">Blogs</a></li>
+                    <li><a href="shorts/" class="nav-link">Shorts</a></li>
+                    <li><a href="research/" class="nav-link">Research</a></li>
+                    <li><a href="projects/" class="nav-link">Projects</a></li>
+                    <li><a href="about/" class="nav-link">About Us</a></li>
                 </ul>
 
                 <!-- Mobile hamburger icon -->
@@ -41,12 +44,12 @@
             <div class="nav-overlay" role="dialog" aria-label="Mobile navigation">
                 <button class="close-button" aria-label="Close menu"><i class="fas fa-times"></i></button>
                 <ul>
-                    <li><a href="#" class="nav-link">Home</a></li>
-                    <li><a href="#" class="nav-link">Blogs</a></li>
-                    <li><a href="#" class="nav-link">Shorts</a></li>
-                    <li><a href="#" class="nav-link">Research</a></li>
-                    <li><a href="#" class="nav-link">Projects</a></li>
-                    <li><a href="#" class="nav-link">About Us</a></li>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="blogs/" class="nav-link">Blogs</a></li>
+                    <li><a href="shorts/" class="nav-link">Shorts</a></li>
+                    <li><a href="research/" class="nav-link">Research</a></li>
+                    <li><a href="projects/" class="nav-link">Projects</a></li>
+                    <li><a href="about/" class="nav-link">About Us</a></li>
                 </ul>
             </div>
         </header>
@@ -55,47 +58,8 @@
         <div class="swiper hero-swiper">
             <div class="swiper-wrapper">
 
-                <!-- Slide 1 -->
-                <div class="swiper-slide">
-                    <div class="hero-section">
-                        <div class="cover-picture">
-                            <img src="assets/images/efe-kurnaz-RnCPiXixooY-unsplash.jpg" alt="Bidirectional RNN Theory" loading="eager">
-                        </div>
-                        <div class="content">
-                            <h3>Latest Blog</h3>
-                            <h1>Why bidirectional RNN is better than unidirectional RNN: A theoretical proof</h1>
-                            <p>Ever wondered how Machine Learning research papers come up with their own mathematical proofs? In this article, we will provide you with a step-by-step, theoretical proof of why a bidirectional Recurrent Neural Network (RNN) performs empirically better than a unidirectional RNN. Our proof is novel and does not exist in Deep Learning literature. By going through this article, you will learn how to write your own proofs!</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slide 2 -->
-                <div class="swiper-slide">
-                    <div class="hero-section">
-                        <div class="cover-picture">
-                            <img src="assets/images/joel-filipe-QwoNAhbmLLo-unsplash.jpg" alt="Biomedical Concept Normalization" loading="lazy">
-                        </div>
-                        <div class="content">
-                            <h3>Latest Research</h3>
-                            <h1>Evaluating the Robustness of Biomedical Concept Normalization</h1>
-                            <p>BERT is vulnerable to adversarial attacks and input transformations. This leads to the linkage of invalid inputs to concepts in an ontology. We study the robustness of different BERT-based Normalization models, including 13 different input transformations, and propose novel adversarial attacks. We found a significant drop in performance. Existing mitigation strategies are also explored.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slide 3 -->
-                <div class="swiper-slide">
-                    <div class="hero-section">
-                        <div class="cover-picture">
-                            <img src="assets/images/simon-lee-zft-W1kVEhg-unsplash.jpg" alt="Unsupervised Feature Selection" loading="lazy">
-                        </div>
-                        <div class="content">
-                            <h3>Latest Project</h3>
-                            <h1>How to perform Unsupervised Feature Selection using Supervised Algorithms</h1>
-                            <p>This article will provide you with a step-by-step process on how we came up with a new Machine Learning (ML) algorithm that performs unsupervised feature selection using any supervised algorithm of your choice such as XGBoost. Our goal is to provide you with insights into the process for developing a new ML algorithm.</p>
-                        </div>
-                    </div>
-                </div>
+                <!-- Filled in by tools/build.mjs with the latest blog, research and project -->
+                <!-- slides -->
 
             </div>
 
@@ -106,6 +70,20 @@
             <!-- Swiper pagination -->
             <div class="swiper-pagination"></div>
         </div>
+
+        <!-- The header above and this footer are reused on every page -->
+        <footer class="footer">
+            <a href="index.html"><img class="logo" src="assets/logo/deepwizai-07.svg" alt="DeepwizAI home"></a>
+            <ul>
+                <li><a href="blogs/">Blogs</a></li>
+                <li><a href="shorts/">Shorts</a></li>
+                <li><a href="research/">Research</a></li>
+                <li><a href="projects/">Projects</a></li>
+                <li><a href="about/">About Us</a></li>
+                <li><a href="feed.xml">RSS</a></li>
+                <li><a href="https://github.com/deepwizai/blog">GitHub</a></li>
+            </ul>
+        </footer>
 
         <!-- JavaScript -->
         <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>

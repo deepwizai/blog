@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>DeepwizAI Writer</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap">
+    <!-- css -->
+</head>
+<body>
+    <header class="bar">
+        <span class="brand"><!-- logo --><b>Writer</b></span>
+        <span id="saved" role="status"></span>
+        <div class="bar-actions">
+            <button type="button" id="example">Open example</button>
+            <button type="button" id="new">New post</button>
+            <button type="button" id="open">Open post</button>
+            <button type="button" id="export" class="primary">Export post</button>
+        </div>
+        <div class="tabs" role="group" aria-label="View">
+            <button type="button" data-view="write" aria-pressed="true">Write</button>
+            <button type="button" data-view="preview" aria-pressed="false">Preview</button>
+        </div>
+    </header>
+
+    <main class="work" data-view="write">
+        <section class="write" aria-label="Editor">
+            <details class="details" open>
+                <summary>Post details</summary>
+                <form id="meta" autocomplete="off">
+                    <label class="wide">Title <input name="title"></label>
+                    <label>Section <select name="section"></select></label>
+                    <label>Date <input name="date" type="date"></label>
+                    <label class="wide">Summary <textarea name="summary" rows="2" placeholder="One or two sentences. Shown on the cards and under the title"></textarea></label>
+                    <label>Authors <input name="authors" placeholder="Separate names with commas"></label>
+                    <label>Topics <input name="topics" placeholder="Separate topics with commas"></label>
+                    <div class="wide suggestions" id="suggestions" role="group" aria-label="Topics already on the site"></div>
+                    <div class="wide cover-row">
+                        <img id="cover-image" alt="">
+                        <div>
+                            <span id="cover-note"></span>
+                            <button type="button" id="cover-choose">Choose a cover image</button>
+                            <button type="button" id="cover-clear" hidden>Remove cover</button>
+                        </div>
+                    </div>
+                    <label>Paper link <input name="paper" type="url" placeholder="https:// (optional)"></label>
+                    <label>Code link <input name="code" type="url" placeholder="https:// (optional)"></label>
+                    <label>Demo link <input name="demo" type="url" placeholder="https:// (optional)"></label>
+                </form>
+            </details>
+
+            <div class="tools" role="toolbar" aria-label="Formatting" id="tools"></div>
+            <textarea id="body" spellcheck="true" aria-label="Post text" placeholder="Write here in Markdown, with LaTeX between $ signs. Drop in images and GIFs, or paste from Google Docs, Word or Notion."></textarea>
+
+            <details class="checks" open>
+                <summary id="checks-title">Checks</summary>
+                <ul id="checks"></ul>
+            </details>
+        </section>
+
+        <section class="view" aria-label="Preview">
+            <div class="view-bar">
+                <div role="group" aria-label="What to preview">
+                    <button type="button" data-show="post" aria-pressed="true">Post</button>
+                    <button type="button" data-show="card" aria-pressed="false">Card</button>
+                </div>
+                <div role="group" aria-label="Screen size">
+                    <button type="button" data-size="wide" aria-pressed="true">Full width</button>
+                    <button type="button" data-size="phone" aria-pressed="false">Phone</button>
+                </div>
+            </div>
+            <div class="frame"><iframe id="preview" title="Preview of the post"></iframe></div>
+        </section>
+    </main>
+
+    <dialog id="done">
+        <h2>Post exported</h2>
+        <p id="done-text"></p>
+        <p>Send the zip to whoever runs the blog. To keep working on it later, choose <b>Open post</b> and pick the same zip.</p>
+        <form method="dialog"><button class="primary">Close</button></form>
+    </dialog>
+
+    <input type="file" id="file-image" accept="image/png,image/jpeg,image/gif,image/webp,image/svg+xml,video/mp4,video/webm" multiple hidden>
+    <input type="file" id="file-cover" accept="image/png,image/jpeg,image/webp" hidden>
+    <input type="file" id="file-post" accept=".zip,.md" hidden>
+    <!-- js -->
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "title": "DeepwizAI",
+  "url": "https://deepwizai.github.io/blog/",
+  "description": "Machine learning blogs, research and projects, with the maths worked through step by step.",
+  "sections": {
+    "blogs": { "name": "Blogs", "singular": "Blog", "description": "Long-form articles that work through the theory step by step." },
+    "shorts": { "name": "Shorts", "singular": "Short", "description": "One idea, one equation, a couple of minutes." },
+    "research": { "name": "Research", "singular": "Research", "description": "Our papers, explained without the page limit." },
+    "projects": { "name": "Projects", "singular": "Project", "description": "Algorithms and tools we built, and how we got there." }
+  },
+  "macros": {
+    "\\R": "\\mathbb{R}",
+    "\\E": "\\mathbb{E}",
+    "\\argmin": "\\operatorname*{arg\\,min}",
+    "\\argmax": "\\operatorname*{arg\\,max}"
+  },
+  "comments": {
+    "repo": "deepwizai/blog",
+    "repoId": "",
+    "category": "Announcements",
+    "categoryId": ""
+  }
+}

@@ -22,7 +22,8 @@ document.addEventListener('keydown', e => {
 // ── Hero swiper ────────────────────────────────────────────────────────────
 const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
 
-const swiper = new Swiper('.hero-swiper', {
+// Only the home page has the hero swiper; the other pages share this file.
+if (document.querySelector('.hero-swiper')) new Swiper('.hero-swiper', {
     loop: true,
     slidesPerView: 1,
     speed: 900,
